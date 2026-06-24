@@ -1,0 +1,43 @@
+============================================================
+ CHAT MULTIUSUARIO EM REDE - SOCKETS TCP
+ Trabalho de Redes de Computadores
+============================================================
+
+ALUNO:
+ Leonardo Henrique Gomes Tiburcio - SC3014894
+
+
+------------------------------------------------------------
+ ARQUIVOS DO PROJETO:
+------------------------------------------------------------
+ - servidor.py ............ Programa do servidor (executar primeiro)
+ - cliente.py ............. Programa do cliente (um por usuario)
+ - Documentacao_Chat_Sockets.pdf ... Documentacao + manual do usuario
+ - README.md .............. Descricao do projeto
+ - LEIA-ME.txt ............ Este arquivo
+
+------------------------------------------------------------
+ COMO EXECUTAR (RESUMO):
+------------------------------------------------------------
+ Requisito: Python 3.7 ou superior (nenhuma biblioteca externa).
+
+ 1) Inicie o servidor (deixe o terminal aberto):
+        python3 servidor.py
+
+ 2) Para cada usuario, abra um novo terminal e rode:
+        python3 cliente.py
+
+ 3) Digite um apelido quando solicitado e comece a conversar.
+
+ Para usar entre maquinas diferentes, edite a linha
+ HOST = "127.0.0.1" no arquivo cliente.py, trocando pelo
+ IP da maquina que roda o servidor.
+
+------------------------------------------------------------
+ COMANDOS DO CHAT:
+------------------------------------------------------------
+ (texto normal)          Envia mensagem para todos
+ /usuarios               Lista os usuarios online
+ /privado <nome> <msg>   Mensagem privada para um usuario
+ /sair                   Sai do chat
+============================================================
